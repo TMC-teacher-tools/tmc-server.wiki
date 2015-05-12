@@ -16,4 +16,10 @@ https://docs.google.com/spreadsheet/ccc?key=0ArtEfH_AQn7-dFBKb3F1QktmZEYtMzBzX0l
 
 ### Definition of Done
 
-todo...
+KESKEN
+
+- Jokainen koodimuutos menee pull-requestina organisaation repoon, eli vähintään kaksi tiimiläistä on lukenut muutokset. 
+
+- Hyvä testikattavuus
+
+- Jamodone - muutokset menevät pull requesteina lopulta Jamon hyväksyttäväksi ennen kuin päätyvät lopullisena tuotantorepoon. 
