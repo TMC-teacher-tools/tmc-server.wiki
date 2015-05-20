@@ -2,7 +2,7 @@ Projektin tietoja
 
 ### Daily scrum
 
-Joka päivä kello 10.30 omassa työtilassa.
+Joka päivä kello 10.30
 
 ### Product Backlog
 
