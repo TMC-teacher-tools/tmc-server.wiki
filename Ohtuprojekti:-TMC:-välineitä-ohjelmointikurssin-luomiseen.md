@@ -24,7 +24,7 @@ KESKEN
 
 - Jokainen koodimuutos menee pull-requestina organisaation repoon, eli vähintään kaksi tiimiläistä on lukenut muutokset. 
 
-- Hyvä testikattavuus
+- Hyvä testikattavuus: hyväksymistestit, testikattavuus yksikkötestauksessa >90%
 
 - Koodi noudattaa tmc-projektin yleisiä koodikäytäntöjä, jotka on kuvattu osoitteessa http://testmycode.github.io/
 
