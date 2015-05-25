@@ -22,9 +22,11 @@ https://docs.google.com/spreadsheet/ccc?key=0ArtEfH_AQn7-dFBKb3F1QktmZEYtMzBzX0l
 
 KESKEN
 
-- Jokainen koodimuutos menee pull-requestina organisaation repoon, eli vähintään kaksi tiimiläistä on lukenut muutokset. 
+- Jokainen koodimuutos menee pull-requestina organisaation repoon, joku toinen katselmoi jokaisen pull-requestin läpi.
 
 - Hyvä testikattavuus: hyväksymistestit, testikattavuus yksikkötestauksessa >90%
+
+- Ominaisuudet, jotka ovat käsin testattavissa sivuilta, testataan myös käsin.
 
 - Koodi noudattaa tmc-projektin yleisiä koodikäytäntöjä, jotka on kuvattu osoitteessa http://testmycode.github.io/
 
