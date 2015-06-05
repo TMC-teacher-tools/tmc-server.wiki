@@ -18,9 +18,13 @@ Google spreadsheetina:
 https://docs.google.com/spreadsheet/ccc?key=0ArtEfH_AQn7-dFBKb3F1QktmZEYtMzBzX0lkdWhadlE&usp=sharing
 
 
+### CI
+
+[![Build Status](https://travis-ci.org/TMC-teacher-tools/tmc-server.svg?branch=disable-courses)](https://travis-ci.org/TMC-teacher-tools/tmc-server)
+
+
 ### Definition of Done
 
-KESKEN
 
 - Jokainen koodimuutos menee pull-requestina organisaation repoon, joku toinen katselmoi jokaisen pull-requestin läpi.
 
