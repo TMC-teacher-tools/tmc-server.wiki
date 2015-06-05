@@ -31,3 +31,5 @@ KESKEN
 - Koodi noudattaa tmc-projektin yleisiä koodikäytäntöjä, jotka on kuvattu osoitteessa http://testmycode.github.io/
 
 - Jamodone - muutokset menevät pull requesteina lopulta Jamon hyväksyttäväksi ennen kuin päätyvät lopullisena tuotantorepoon. 
+
+- Manuaalin päivittäminen ajan tasalle
